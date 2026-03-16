@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untitled Document</title>
+<style>
+
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.container {
+    width: 420px;
+    border: 1px solid #999;
+    padding: 25px;
+    margin-left: 120px;
+    margin-top: 60px;
+}
+
+h1 {
+    font-size: 26px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.options {
+    text-align: left;
+}
+
+label {
+    font-weight: normal;
+    color: #555;
+    display: block;
+    margin-bottom: 4px;
+}
+
+select {
+    padding: 6px;
+    border: 1px solid #aaa;
+    background: #fafafa;
+    margin-bottom: 18px;
+}
+
+
+button {
+    background: #ddd;
+    border: 1px solid #888;
+    padding: 10px;
+    width: 60%;
+    margin-left: 40px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Intramurals Eligibility Checker</h1>
+
+<div class="options">
+
+<label>Registered Online?</label>
+<select id="registerrr">
+<option value="yes">YES</option>
+<option value="no">NO</option>
+</select>
+
+<label>Medical Clearance?</label>
+<select id="medicalll">
+<option value="yes">YES</option>
+<option value="no">NO</option>
+</select>
+
+<div>
+
+<div>
+<label>Grade Level?</label>
+<select id="gradesss">
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+</select>
+</div>
+
+<div style="flex:1;">
+<label>Section?</label>
+<select id="sectionsss">
+<option>Emerald</option>
+<option>Ruby</option>
+<option>Luna</option>
+<option>Amorsolo</option>
+<option>Tinio</option>
+<option>Jose</option>
+</select>
+</div>
+
+</div>
+
+<div class="result">
+<h3 id="result"></h3>
+</div>
+
+<button onclick="checkbutton()">Check</button>
+
+</div>
+
+</div>
+<script src="script.py"></script>
+
+</body>
+</html>
